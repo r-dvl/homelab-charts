@@ -3,10 +3,10 @@ entries:
   backup-manager:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.534851848Z"
+    created: "2026-11-30T10:19:04.377915164Z"
     description: backup-manager is a companion application to Sonarr and Radarr that
       manages and downloads subtitles.
-    digest: 6e953a97908b766529d424de2a2bbb85669b7a2969f54ab9ffd6938360aad8e0
+    digest: 1515e639504a4317dab5785d6ac7edd3ae92ea8d416ce8ccdca3fddfd437443e
     icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons@master/png/backup-manager-light.png
     name: backup-manager
     type: application
@@ -15,7 +15,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.534540254Z"
+    created: "2026-11-30T10:19:04.377602917Z"
     description: backup-manager is a companion application to Sonarr and Radarr that
       manages and downloads subtitles.
     digest: 55115e483d6804c0facd4de5bb43acbbcb8770c5d476223efff3053ee04ad86b
@@ -28,10 +28,10 @@ entries:
   bazarr:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.535461587Z"
+    created: "2026-11-30T10:19:04.378438166Z"
     description: Bazarr is a companion application to Sonarr and Radarr that manages
       and downloads subtitles.
-    digest: 5cc58ccf7c484ee0106f4155195ae1d599138f6688010e1164a7abd9131ac01b
+    digest: 07a9af6c93611df63e361fbc8c57e425b5ef5fce8585e0fe98d549bcc5339afc
     icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons@master/png/bazarr-light.png
     name: bazarr
     type: application
@@ -40,7 +40,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.535150914Z"
+    created: "2026-11-30T10:19:04.378161122Z"
     description: Bazarr is a companion application to Sonarr and Radarr that manages
       and downloads subtitles.
     digest: fdceba95b88002d10cc8bdcfa3f6f0bc6eb9dfb5a0146336c7f0ec5f0289eb4c
@@ -53,10 +53,10 @@ entries:
   calibre-web:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.536040659Z"
+    created: "2026-11-30T10:19:04.378990532Z"
     description: Calibre Web is a web app for browsing, reading and downloading eBooks
       using an existing Calibre database.
-    digest: cc56d527984c4162f7ada3cd7a31ca49193c83644993a713479176c203dcaa21
+    digest: cbea8d53ca88b88acdbd527484389ce6477eb35a9e098b56127d4fa5180af92e
     icon: https://th.bing.com/th/id/R.60f62bc8e9ee1df35780b8f96753f433?rik=ZIiztdszqSgXHw&pid=ImgRaw&r=0
     name: calibre-web
     type: application
@@ -65,7 +65,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.535745349Z"
+    created: "2026-11-30T10:19:04.378715601Z"
     description: Calibre Web is a web app for browsing, reading and downloading eBooks
       using an existing Calibre database.
     digest: 5a11afef86dcb46ddcee11309cccea1569084f47bfceff4830117ab19cc4c634
@@ -78,10 +78,10 @@ entries:
   cloudflare-ddns:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.536460014Z"
+    created: "2026-11-30T10:19:04.379397491Z"
     description: Cloudflare Dynamic DNS is a simple Docker image for updating a Cloudflare
       DNS record with your external IP address.
-    digest: bbc182508cd5fdd6310bb8997caa80fc19002c34cb803eb5baf1e2052b9ac54c
+    digest: 325dbaa8a3e4d9484b3d3e077fa075a43b879c3994fdee23a9bc0fb8e8201c4f
     icon: https://static-00.iconduck.com/assets.00/cloudflare-icon-2048x926-mxn8koxq.png
     name: cloudflare-ddns
     type: application
@@ -90,7 +90,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.536254488Z"
+    created: "2026-11-30T10:19:04.379199325Z"
     description: Cloudflare Dynamic DNS is a simple Docker image for updating a Cloudflare
       DNS record with your external IP address.
     digest: fa817b10b9610ccdebf2898ad64425fb9ed5ccee231d83f5106364b3bdf1ab7b
@@ -103,9 +103,9 @@ entries:
   cloudflared:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.536675656Z"
+    created: "2026-11-30T10:19:04.379613925Z"
     description: Cloudflared is a simple Docker image for running Cloudflared.
-    digest: ca55d68f084ae15db28b17748eb455ac59e7170df37662142c093acdbb765f83
+    digest: 7992d32acf75cf18dad1b69882022bd9f9cd0b14786fa32316f0fe86c91d27f2
     icon: https://static-00.iconduck.com/assets.00/cloudflare-icon-2048x926-mxn8koxq.png
     name: cloudflared
     type: application
@@ -115,7 +115,18 @@ entries:
   daily-news:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.537318975Z"
+    created: "2026-11-30T10:19:04.380854816Z"
+    description: A Helm chart for Kubernetes to deploy daily-news, a personal feed
+      of political changes in Spain from official sources (BOE, Consejo de Ministros).
+    digest: 4ed2b1dc04d25f4899ad10a2b72d5fcadfe03b229d8d661e532a0eb21865bf82
+    name: daily-news
+    type: application
+    urls:
+    - https://r-dvl.github.io/homelab-charts/daily-news-1.1.0.tgz
+    version: 1.1.0
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-11-30T10:19:04.379970928Z"
     description: A Helm chart for Kubernetes to deploy daily-news, a personal feed
       of political changes in Spain from official sources (BOE, Consejo de Ministros).
     digest: a69279829243992d4b1b6b33e2388d839e04e21bd421874b6cf3dd116460c301
@@ -127,10 +138,10 @@ entries:
   flaresolverr:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.53783642Z"
+    created: "2026-11-30T10:19:04.381160142Z"
     description: FlareSolverr is a proxy server to bypass Cloudflare and DDoS-GUARD
       protection, used by Prowlarr/Jackett.
-    digest: 8245a8c0e2cda08a7583aa15db5e40c818f616e25975291b3e667faffb6e9973
+    digest: da1b2014600d8fad21e992590781fc03c85b4b04ebb51ffd44c6ccfd5f21fe4e
     icon: https://raw.githubusercontent.com/FlareSolverr/FlareSolverr/master/resources/flaresolverr_logo.svg
     name: flaresolverr
     type: application
@@ -140,9 +151,9 @@ entries:
   immich:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.538242946Z"
+    created: "2026-11-30T10:19:04.381534863Z"
     description: Easily back up, organize, and manage your photos on your own server.
-    digest: 56fc16496a75f3b32571cb8f0987daf1f19431a7fceb2c2ea05e5f6758f811dd
+    digest: b9c7944c42bbf5d1f6cdd2a2c52d2af2a9e1cc4b7af697787051f56eb17bd90d
     icon: https://avatars.githubusercontent.com/u/109746326?s=200&v=4
     name: immich
     type: application
@@ -152,9 +163,9 @@ entries:
   jackett:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.538864723Z"
+    created: "2026-11-30T10:19:04.382159978Z"
     description: API Support for your favorite torrent trackers.
-    digest: 745775429e78c74a8bc9ea2f0f5095cfa6f18c3a2412231b20d433527d06af26
+    digest: 16e92e53f80c899972cc195390c53c62228ed633bf5e15cfd4fa063f31a4e12f
     icon: https://lignux.com/wp-content/uploads/2021/06/Jackett-logo.png
     name: jackett
     type: application
@@ -163,7 +174,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.538531686Z"
+    created: "2026-11-30T10:19:04.381812568Z"
     description: API Support for your favorite torrent trackers.
     digest: fe828eee275dfcdb762d213c9df8fb2f5d97c0510815aeb31c10324d7440ac1c
     icon: https://lignux.com/wp-content/uploads/2021/06/Jackett-logo.png
@@ -175,10 +186,10 @@ entries:
   jellyfin:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.5394065Z"
+    created: "2026-11-30T10:19:04.382724922Z"
     description: Jellyfin is a Free Software Media System that puts you in control
       of managing and streaming your media.
-    digest: d1b1238a4e575d79705e6268114a0dd76cd8c58502817f2898503b446bbcd835
+    digest: 25826ec5dbf29d86dc5171b18ebdb00f9f1ac00367d45b8ec463a0f60d9849ae
     icon: https://www.openhab.org/logos/jellyfin.png
     name: jellyfin
     type: application
@@ -187,7 +198,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.539139392Z"
+    created: "2026-11-30T10:19:04.382446346Z"
     description: Jellyfin is a Free Software Media System that puts you in control
       of managing and streaming your media.
     digest: 8e012b2dfe3b174bb40a98476156ade5be3efeda7550ba980dc82039acbac4b9
@@ -200,9 +211,9 @@ entries:
   jellyseerr:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.539898844Z"
+    created: "2026-11-30T10:19:04.383188445Z"
     description: Request management and media discovery tool for the Jellyfin ecosystem.
-    digest: 6cde65b1a701b2a021d655106411a9a80be44551aefd03f458442bf0c10ad177
+    digest: 1e033ef8a811f724e12bd0037c7c40b9c02beabdcdefd2ccce6551ef6e4ab7fd
     icon: https://docs.armbian.com/images/JEL001.png
     name: jellyseerr
     type: application
@@ -211,7 +222,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.539627679Z"
+    created: "2026-11-30T10:19:04.382944691Z"
     description: Request management and media discovery tool for the Jellyfin ecosystem.
     digest: 33dde9afcf4526bd8acc5be6f769896eb3e3cf9b695fc56bca81ef6511064576
     icon: https://docs.armbian.com/images/JEL001.png
@@ -223,10 +234,10 @@ entries:
   kavita:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.540130228Z"
+    created: "2026-11-30T10:19:04.383404469Z"
     description: kavita is a companion application to Sonarr and Radarr that manages
       and downloads subtitles.
-    digest: 801e356730bc63fb1003e74a6278851f89636820524f3cdc86db57b5980e1418
+    digest: 86b484a1f8c51fd7ad9b381412df2ef73b549455ee966bc0977b941603490f7c
     icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons@master/png/kavita-light.png
     name: kavita
     type: application
@@ -236,9 +247,9 @@ entries:
   komga:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.540615111Z"
+    created: "2026-11-30T10:19:04.383891116Z"
     description: A Helm chart for Kubernetes to deploy Komga, a comics/mangas server.
-    digest: 6f4a5174d9acba88c94e990a1ecb0cc2b53fa9025bbd763e08feb1611bda344d
+    digest: dd498a3f038bebe2b74ea134585a7e7455cac8717dba9114c43724f3f949eb04
     name: komga
     type: application
     urls:
@@ -246,7 +257,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.540361222Z"
+    created: "2026-11-30T10:19:04.383636005Z"
     description: A Helm chart for Kubernetes to deploy Komga, a comics/mangas server.
     digest: 50590bc16aa27e3a2d63cf5c0c886ec1deb61648dcfa4e11fc5a08eba51c4394
     name: komga
@@ -257,9 +268,9 @@ entries:
   node-red:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.540844022Z"
+    created: "2026-11-30T10:19:04.384101381Z"
     description: Node-RED is a flow-based development tool for visual programming.
-    digest: 16fd2433974ceb57ecc851842b12c72b3d900b03a925d5842bcbfc1fa12a7dc5
+    digest: 963a19ce0357f2490720e0fe7f12a01481da92fe7a6021f1c3398d06ba8b01d7
     name: node-red
     type: application
     urls:
@@ -268,10 +279,10 @@ entries:
   plex:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.541061997Z"
+    created: "2026-11-30T10:19:04.384742664Z"
     description: Plex is a media server that allows you to organize and stream your
       media.
-    digest: 51cea36351415d5c1a6165f716d02a1844036ed1d8588e39339dd90b166ed95b
+    digest: 5e4c79d5884981c95212ca3e8aacf12e746869d19bcb393283958fecd9180cf2
     icon: https://th.bing.com/th/id/OIP.D15448TzysfzP93bOo1auQAAAA?rs=1&pid=ImgDetMain
     name: plex
     type: application
@@ -281,9 +292,9 @@ entries:
   prowlarr:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.542007091Z"
+    created: "2026-11-30T10:19:04.385269271Z"
     description: Prowlarr is a newsgroup indexer manager.
-    digest: a729583330670862c9782625c230de806c343cb1ddce519de429a815c252a417
+    digest: 27449122ac29be55480b7686783bf52a5ae55bcbfef7e0b52a26b3182942aa8b
     icon: https://static-00.iconduck.com/assets.00/prowlarr-icon-1024x1024-vyf0hy1t.png
     name: prowlarr
     type: application
@@ -292,7 +303,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.541710619Z"
+    created: "2026-11-30T10:19:04.385004325Z"
     description: Prowlarr is a newsgroup indexer manager.
     digest: c8082f14363ab0e46ee87865b5000adc38b59e8f74e717cb91ef1101736faf97
     icon: https://static-00.iconduck.com/assets.00/prowlarr-icon-1024x1024-vyf0hy1t.png
@@ -304,10 +315,10 @@ entries:
   qbittorrent:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.54249659Z"
+    created: "2026-11-30T10:19:04.385785994Z"
     description: QBittorrent is a free, open-source, fast and lightweight P2P BitTorrent
       client.
-    digest: fd84036362bed1d2050708ea2e137fe683d67b7be29693df303069a276debc97
+    digest: 1bbb004821ce199a8a580dd2ff11d04568c2925a529c3a2cb68078fb36437854
     icon: https://static-00.iconduck.com/assets.00/qbittorrent-icon-2048x2048-kbb7ayst.png
     name: qbittorrent
     type: application
@@ -316,7 +327,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.542252416Z"
+    created: "2026-11-30T10:19:04.385513607Z"
     description: QBittorrent is a free, open-source, fast and lightweight P2P BitTorrent
       client.
     digest: 01e424bd82b7affe62578462bd8eef442ee8b9333f61ac56f7ac352ce5a275d4
@@ -329,9 +340,9 @@ entries:
   qr-code-generator:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.542716177Z"
+    created: "2026-11-30T10:19:04.385996469Z"
     description: qr-code-generator is a simple Docker image for running qr-code-generator.
-    digest: 90ea1befb2ec21d09a4bcdc2d4cbe4b8c9156698b9e4c51144fed6b6fc5f5472
+    digest: 559d5e53f30f92a96beeb8e1475a38be0c199d318cd0d3e0555d91434ac3a4b4
     icon: https://static-00.iconduck.com/assets.00/cloudflare-icon-2048x926-mxn8koxq.png
     name: qr-code-generator
     type: application
@@ -341,9 +352,9 @@ entries:
   radarr:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.5432008Z"
+    created: "2026-11-30T10:19:04.38646533Z"
     description: Radarr is a movie collection manager for Usenet and BitTorrent users.
-    digest: 07e4c4a0bbd0cf27eb50f974cb5d8cd0f6510226012acc1273f1074007f17af7
+    digest: c830b1aaf4ed7369da10a16eb1059afbe70f4be54ddd1b0452e1a625f06a18ed
     icon: https://w7.pngwing.com/pngs/514/119/png-transparent-the-pirate-bay-hd-logo.png
     name: radarr
     type: application
@@ -352,7 +363,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.542947162Z"
+    created: "2026-11-30T10:19:04.386219292Z"
     description: Radarr is a movie collection manager for Usenet and BitTorrent users.
     digest: d4cca7c5fde14e3769cd326c904f3c9ac0db47d0a1da3a4839d9ed1fd0e56349
     icon: https://w7.pngwing.com/pngs/514/119/png-transparent-the-pirate-bay-hd-logo.png
@@ -364,9 +375,9 @@ entries:
   sonarr:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.543672272Z"
+    created: "2026-11-30T10:19:04.386939359Z"
     description: Sonarr is a PVR for Usenet and BitTorrent users.
-    digest: 7eadd56d0dc6b04ae01113f4718ca9d936d874b8876b6f5504dcb8e5f65b8fe1
+    digest: b394dd663e7d480cb1a2b84d2d02ea191cff9c7a0e113580f5257f44b80196da
     icon: https://static-00.iconduck.com/assets.00/sonarr-icon-1024x1024-wkay604k.png
     name: sonarr
     type: application
@@ -375,7 +386,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.5434229Z"
+    created: "2026-11-30T10:19:04.386695384Z"
     description: Sonarr is a PVR for Usenet and BitTorrent users.
     digest: 9d3014ccdcf1f63327d4cecde2bb49e9b989d0fedde0bdbaff77b6a046d68669
     icon: https://static-00.iconduck.com/assets.00/sonarr-icon-1024x1024-wkay604k.png
@@ -387,10 +398,10 @@ entries:
   vaultwarden:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.544086349Z"
+    created: "2026-11-30T10:19:04.387539776Z"
     description: Vaultwarde is an unofficial Bitwarden compatible server written in
       Rust.
-    digest: 95bd279c6fb7e83b3d482f1202ab001be49e8f257c950256e37eef9a671a50c1
+    digest: 40f0a3589c7bea9c8d265cd1cf363a887e79b40e09efa5fb9dae1bcc87b00ea7
     icon: https://static-00.iconduck.com/assets.00/bitwarden-icon-2048x2048-dpfdlf2a.png
     name: vaultwarden
     type: application
@@ -399,7 +410,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.543884929Z"
+    created: "2026-11-30T10:19:04.387241771Z"
     description: Vaultwarde is an unofficial Bitwarden compatible server written in
       Rust.
     digest: 75f9cce8c925860ea3758cda51c54a4207f77356041c8930b649d7fba31c2903
@@ -412,10 +423,10 @@ entries:
   whisper:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.544521127Z"
+    created: "2026-11-30T10:19:04.38821069Z"
     description: whisper is a companion application to Sonarr and Radarr that manages
       and downloads subtitles.
-    digest: 4569c4f5aab0c2f2a70ec8a158cbc13025fa90a5ae8616947700e1f9a6592b36
+    digest: 3a8c938e34fb0b634bfdd2da16b745a20f4c81d719574abf26dd783d3c47dae5
     icon: https://upload.wikimedia.org/wikipedia/commons/6/66/OpenAI_logo_2025_%28symbol%29.svg
     name: whisper
     type: application
@@ -424,7 +435,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-30T09:31:32.544305606Z"
+    created: "2026-11-30T10:19:04.387877942Z"
     description: whisper is a companion application to Sonarr and Radarr that manages
       and downloads subtitles.
     digest: a33eeafeb04153b6bb660a01c65792dfa561e1f7907b0b5818dbcb9d3c8ca23d
@@ -434,4 +445,4 @@ entries:
     urls:
     - https://r-dvl.github.io/homelab-charts/whisper-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-30T09:31:32.534108951Z"
+generated: "2026-11-30T10:19:04.377157712Z"
