@@ -1,0 +1,6 @@
+apiVersion: v2
+name: daily-news
+description: A Helm chart for Kubernetes to deploy daily-news, a personal feed of political changes in Spain from official sources (BOE, Consejo de Ministros).
+type: application
+version: 1.0.0
+appVersion: "latest"
