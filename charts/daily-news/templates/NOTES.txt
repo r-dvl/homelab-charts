@@ -1,0 +1,12 @@
+daily-news desplegado.
+
+{{- if .Values.ingress.enabled }}
+URL: {{- range .Values.ingress.hosts }} https://{{ .host }}{{- end }}
+  Recuerda proteger el hostname con una aplicación de Cloudflare Access.
+{{- end }}
+
+Lanzar la ingesta a mano (primera carga):
+  kubectl -n {{ .Release.Namespace }} create job --from=cronjob/{{ include "daily-news.fullname" . }}-ingest ingest-manual-$(date +%s)
+
+Logs de la última ingesta:
+  kubectl -n {{ .Release.Namespace }} logs -l app.kubernetes.io/component=ingest --tail=50
